@@ -13,10 +13,10 @@
     10
   ],
   "boardSize": 25,
-  "totalWagered": 542.6,
-  "playerCount": 9,
-  "cacheUpdatedAt": "2026-12-08 09:54:03",
-  "updatedAt": "2026-12-08T09:54:03.727Z",
+  "totalWagered": 860.82,
+  "playerCount": 10,
+  "cacheUpdatedAt": "2026-12-09 07:36:56",
+  "updatedAt": "2026-12-09T07:36:56.169Z",
   "entries": [
     {
       "rank": 1,
@@ -27,55 +27,62 @@
     },
     {
       "rank": 2,
-      "masked": "al******eg",
-      "hash": "092a0cdb2f866aa3",
-      "wagered": 144.35,
+      "masked": "Ca******ne",
+      "hash": "b1a63b32c12d30df",
+      "wagered": 185,
       "prize": 15
     },
     {
       "rank": 3,
-      "masked": "Me*****d1",
-      "hash": "afad78772a9112f1",
-      "wagered": 85.1,
+      "masked": "al******eg",
+      "hash": "092a0cdb2f866aa3",
+      "wagered": 167.28,
       "prize": 10
     },
     {
       "rank": 4,
-      "masked": "Uk**di",
-      "hash": "5945cce45705524e",
-      "wagered": 68.28,
+      "masked": "Me*****d1",
+      "hash": "afad78772a9112f1",
+      "wagered": 166.77,
       "prize": 0
     },
     {
       "rank": 5,
-      "masked": "Ma********09",
-      "hash": "62c2c55dda8ef0f4",
-      "wagered": 18.73,
+      "masked": "Uk**di",
+      "hash": "5945cce45705524e",
+      "wagered": 89.45,
       "prize": 0
     },
     {
       "rank": 6,
+      "masked": "Ma********09",
+      "hash": "62c2c55dda8ef0f4",
+      "wagered": 25.93,
+      "prize": 0
+    },
+    {
+      "rank": 7,
       "masked": "Ba*****e1",
       "hash": "a0b3a26db0009400",
       "wagered": 4.65,
       "prize": 0
     },
     {
-      "rank": 7,
+      "rank": 8,
       "masked": "Pe*****45",
       "hash": "4179a63b8a1983a1",
       "wagered": 3.95,
       "prize": 0
     },
     {
-      "rank": 8,
+      "rank": 9,
       "masked": "X***1",
       "hash": "13a637f4f641b342",
-      "wagered": 2.22,
+      "wagered": 2.47,
       "prize": 0
     },
     {
-      "rank": 9,
+      "rank": 10,
       "masked": "wu****33",
       "hash": "94c3f6a744596f84",
       "wagered": 0.63,
