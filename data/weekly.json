@@ -1,7 +1,7 @@
 {
-  "cycle": "2026-12-07",
-  "periodStart": "2026-12-07",
-  "periodEnd": "2026-12-13",
+  "cycle": "2026-12-14",
+  "periodStart": "2026-12-14",
+  "periodEnd": "2026-12-20",
   "cycleMode": "weekly",
   "cycleStartDay": 1,
   "timezone": "Europe/London",
@@ -13,80 +13,17 @@
     10
   ],
   "boardSize": 25,
-  "totalWagered": 1318.4,
-  "playerCount": 10,
-  "cacheUpdatedAt": "2026-12-13 11:45:49",
-  "updatedAt": "2026-12-13T11:45:49.902Z",
+  "totalWagered": 513.86,
+  "playerCount": 1,
+  "cacheUpdatedAt": "2026-12-14 10:38:05",
+  "updatedAt": "2026-12-14T10:38:05.751Z",
   "entries": [
     {
       "rank": 1,
-      "masked": "Ca******ne",
-      "hash": "b1a63b32c12d30df",
-      "wagered": 495.12,
-      "prize": 25
-    },
-    {
-      "rank": 2,
       "masked": "Me*****d1",
       "hash": "afad78772a9112f1",
-      "wagered": 228.8,
-      "prize": 15
-    },
-    {
-      "rank": 3,
-      "masked": "Et*******ke",
-      "hash": "2fd7d28f99e4703e",
-      "wagered": 214.82,
-      "prize": 10
-    },
-    {
-      "rank": 4,
-      "masked": "al******eg",
-      "hash": "092a0cdb2f866aa3",
-      "wagered": 196.08,
-      "prize": 0
-    },
-    {
-      "rank": 5,
-      "masked": "Uk**di",
-      "hash": "5945cce45705524e",
-      "wagered": 133.81,
-      "prize": 0
-    },
-    {
-      "rank": 6,
-      "masked": "Ma********09",
-      "hash": "62c2c55dda8ef0f4",
-      "wagered": 31.62,
-      "prize": 0
-    },
-    {
-      "rank": 7,
-      "masked": "Pe*****45",
-      "hash": "4179a63b8a1983a1",
-      "wagered": 8.1,
-      "prize": 0
-    },
-    {
-      "rank": 8,
-      "masked": "Ba*****e1",
-      "hash": "a0b3a26db0009400",
-      "wagered": 4.65,
-      "prize": 0
-    },
-    {
-      "rank": 9,
-      "masked": "X***1",
-      "hash": "13a637f4f641b342",
-      "wagered": 4.64,
-      "prize": 0
-    },
-    {
-      "rank": 10,
-      "masked": "wu****33",
-      "hash": "94c3f6a744596f84",
-      "wagered": 0.76,
-      "prize": 0
+      "wagered": 513.86,
+      "prize": 25
     }
   ]
 }
