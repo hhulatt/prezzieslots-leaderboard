@@ -1,0 +1,108 @@
+{
+  "cycle": "2026-12-01",
+  "periodStart": "2026-12-01",
+  "periodEnd": "2026-12-31",
+  "cycleMode": "monthly",
+  "cycleStartDay": 1,
+  "timezone": "Europe/London",
+  "fullUsernames": false,
+  "prizePool": 500,
+  "prizes": [
+    200,
+    120,
+    80,
+    60,
+    40
+  ],
+  "boardSize": 25,
+  "totalWagered": 47578.81,
+  "playerCount": 12,
+  "cacheUpdatedAt": "2027-01-01 03:42:13",
+  "updatedAt": "2027-01-01T03:42:13.173Z",
+  "entries": [
+    {
+      "rank": 1,
+      "masked": "Me*****d1",
+      "hash": "afad78772a9112f1",
+      "wagered": 42244.95,
+      "prize": 200
+    },
+    {
+      "rank": 2,
+      "masked": "Ma********09",
+      "hash": "62c2c55dda8ef0f4",
+      "wagered": 2056.18,
+      "prize": 120
+    },
+    {
+      "rank": 3,
+      "masked": "Ca******ne",
+      "hash": "b1a63b32c12d30df",
+      "wagered": 1396.08,
+      "prize": 80
+    },
+    {
+      "rank": 4,
+      "masked": "Et*******ke",
+      "hash": "2fd7d28f99e4703e",
+      "wagered": 931.88,
+      "prize": 60
+    },
+    {
+      "rank": 5,
+      "masked": "Uk**di",
+      "hash": "5945cce45705524e",
+      "wagered": 406.11,
+      "prize": 40
+    },
+    {
+      "rank": 6,
+      "masked": "wu****33",
+      "hash": "94c3f6a744596f84",
+      "wagered": 218.2,
+      "prize": 0
+    },
+    {
+      "rank": 7,
+      "masked": "al******eg",
+      "hash": "092a0cdb2f866aa3",
+      "wagered": 197.48,
+      "prize": 0
+    },
+    {
+      "rank": 8,
+      "masked": "X***1",
+      "hash": "13a637f4f641b342",
+      "wagered": 101.38,
+      "prize": 0
+    },
+    {
+      "rank": 9,
+      "masked": "Pe*****45",
+      "hash": "4179a63b8a1983a1",
+      "wagered": 11.9,
+      "prize": 0
+    },
+    {
+      "rank": 10,
+      "masked": "Re***33",
+      "hash": "782f475873246c19",
+      "wagered": 6.78,
+      "prize": 0
+    },
+    {
+      "rank": 11,
+      "masked": "Ba*****e1",
+      "hash": "a0b3a26db0009400",
+      "wagered": 4.65,
+      "prize": 0
+    },
+    {
+      "rank": 12,
+      "masked": "d1*******by",
+      "hash": "974315f4046a2a7c",
+      "wagered": 3.23,
+      "prize": 0
+    }
+  ]
+}
